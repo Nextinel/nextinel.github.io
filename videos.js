@@ -13,7 +13,7 @@ const portfolioVideos = [
     "title": "Battleground system",
     "description": "",
     "youtube_url": "https://www.youtube.com/watch?v=MHdYZiDeU6g",
-    "title_ru": "Боевая система (Battleground)",
+    "title_ru": "Battleground система",
     "description_ru": ""
   },
   {
@@ -38,14 +38,14 @@ const portfolioVideos = [
     "description": "Just showing up some smooth things",
     "youtube_url": "https://www.youtube.com/watch?v=vxOTQDcCW6Y",
     "title_ru": "Хоррор-механики",
-    "description_ru": "Демонстрация плавных эффектов."
+    "description_ru": "Просто плавные эффекты"
   },
   {
     "id": 6,
     "title": "Obby For Ugc",
     "description": "",
     "youtube_url": "https://www.youtube.com/watch?v=GY6HLH168ac",
-    "title_ru": "Obby для UGC",
+    "title_ru": "Obby For UGC",
     "description_ru": ""
   },
   {
@@ -53,7 +53,7 @@ const portfolioVideos = [
     "title": "Pets Simulator",
     "description": "Alpha version",
     "youtube_url": "https://www.youtube.com/watch?v=CP-pHGQzigQ",
-    "title_ru": "Симулятор питомцев",
+    "title_ru": " Pets Simulator",
     "description_ru": "Альфа-версия."
   },
   {
@@ -61,7 +61,7 @@ const portfolioVideos = [
     "title": "2D 3D?",
     "description": "",
     "youtube_url": "https://www.youtube.com/watch?v=AjXWWAW5Ths",
-    "title_ru": "2D или 3D?",
+    "title_ru": "2D 3D?",
     "description_ru": ""
   }
 ];
