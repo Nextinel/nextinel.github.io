@@ -1,4 +1,3 @@
-// Project videos. Add entries to this array to update the portfolio.
 const portfolioVideos = [
   {
     "id": 1,
