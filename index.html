@@ -1,71 +1,66 @@
 <!DOCTYPE html>
 <html lang="en">
 <head>
-    <meta charset="UTF-8">
-    <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Nextinel - Portfolio</title>
-    <link rel="stylesheet" href="style.css">
-    <link href="https://fonts.googleapis.com/css2?family=Orbitron:wght@400&family=Russo+One&display=swap" rel="stylesheet">
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="description" content="Nextinel — Roblox and Luau developer portfolio.">
+  <title>Nextinel — Developer</title>
+  <link rel="stylesheet" href="style.css">
+  <script src="videos.js" defer></script>
+  <script src="script.js" defer></script>
 </head>
 <body>
+  <div class="page">
     <header>
-        <div class="logo-container">
-            <span class="logo-text">./portfolio</span>
-        </div>
-
-        <span style="color: var(--accent-color); font-size: 0.8rem;">last updated: 06/01/2026</span>
-
-        <div class="nav-buttons">
-            <a href="#hero" button class="nav-button">Home</button></a>
-            <a href="#work" button class="nav-button">Projects</button></a>
-            <a href="#contacts" button class="nav-button">Contact</button></a>
-        </div>
+      <a class="wordmark" href="#top">./portfolio</a>
+      <nav data-i18n-label="navigation" aria-label="Navigation">
+        <a href="#work" data-i18n="navWork">Work</a>
+        <a href="#contacts" data-i18n="navContact">Contact</a>
+      </nav>
+      <div class="languages" role="group" data-i18n-label="language" aria-label="Language">
+        <button type="button" data-language="ru" lang="ru" aria-pressed="false">RU</button>
+        <span aria-hidden="true">/</span>
+        <button type="button" data-language="en" lang="en" aria-pressed="true">EN</button>
+      </div>
     </header>
-
-    <div id="video-modal" class="modal">
-        <div class="modal-content">
-            <span class="close-button">&times;</span>
-            <div id="video-container"></div>
-        </div>
-    </div>
-
     <main>
-        <section id="hero">
-            <div class="hero-content">
-                <h1>Nextinel</h1>
-                <p id="developer-title">> developer</p>
-            </div>
-        </section>
-
-        <section id="work">
-            <h2>My Projects</h2>
-            <div id="video-gallery">
-                <!-- Videos will be loaded here -->
-            </div>
-        </section>
-
-        <section id="contacts">
-            <h2>Contact</h2>
-            <div class="discord-contact-container">
-                <a href="https://discord.com/users/nextinel" target="_blank" rel="noopener noreferrer">
-                    <img src="dc_icon.png" alt="Discord Icon" class="discord-icon-img">
-                </a>
-                
-                <div>
-                    <img class="discord-pfp" src="dc_pfp.png" alt="Discord""></img>
-
-                    <span class="discord-nickname">
-                        nextinel
-                    </span>
-                </div>
-            </div>
-        </section>
+      <section id="top" class="intro">
+        <p class="role"><span aria-hidden="true">&gt; </span><span data-i18n="role">Roblox developer</span><span class="cursor" aria-hidden="true">_</span></p>
+        <h1>Nextinel</h1>
+        <p class="bio" data-i18n="bio">I've been developing in Luau for over 5 years. I build gameplay systems, GUIs and tools for Roblox Studio.</p>
+        <p class="details" data-i18n="details">I work with modular architecture, OOP, typing, client/server networking, optimization and exploit protection.</p>
+        <div class="intro-links">
+          <a href="#contacts" data-i18n="contactMe">Contact me ↗</a>
+          <a href="https://github.com/Nextinel" target="_blank" rel="noopener noreferrer">GitHub ↗</a>
+        </div>
+      </section>
+      <section id="work" class="work">
+        <h2 data-i18n="workTitle">Selected work</h2>
+        <div id="video-gallery" class="video-grid"></div>
+        <p id="gallery-status" role="status" hidden></p>
+      </section>
+      <section id="contacts" class="contacts">
+        <h2 data-i18n="contactTitle">Contact</h2>
+        <p data-i18n="contactIntro">Send me a message if you'd like to discuss a project.</p>
+        <div class="contact-list">
+          <div class="contact-row">
+            <span>Discord</span><button type="button" id="copy-discord">nextinel <span data-i18n="copy">[copy]</span></button>
+          </div>
+          <div class="contact-row">
+            <span>GitHub</span><a href="https://github.com/Nextinel" target="_blank" rel="noopener noreferrer">Nextinel ↗</a>
+          </div>
+        </div>
+        <p id="copy-status" role="status"></p>
+        <p class="note" data-i18n="limits">Individual systems only. No exploits, full games or team work.</p>
+      </section>
     </main>
-
-    <footer>
-        <p>© 2026 Nextinel. All rights reserved.</p>
-    </footer>
-
-    <script src="script.js"></script>
+    <footer><span>© 2026 Nextinel</span><a href="#top" data-i18n="backTop">Back to top ↑</a></footer>
+  </div>
+  <dialog id="video-modal" aria-labelledby="modal-title">
+    <div class="modal-head"><h2 id="modal-title"></h2><button id="close-modal" type="button" data-i18n-label="close" aria-label="Close">×</button></div>
+    <div id="video-container"></div>
+    <a id="open-youtube" target="_blank" rel="noopener noreferrer" data-i18n="openYoutube">Open on YouTube ↗</a>
+  </dialog>
+  <noscript><p>JavaScript is required to display the videos and switch languages.</p></noscript>
 </body>
 </html>
